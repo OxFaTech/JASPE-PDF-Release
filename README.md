@@ -6,39 +6,44 @@
 
 PDF viewer and editor for Linux and Windows (x64) by OxFaTech: view PDF files, edit them, fill in
 and build forms, arrange pages, sign. Free of charge, closed source. The user interface is in
-German.
+English and German.
 
 This repository contains only the finished packages (releases), no source code.
 
+<img src="screenshots/store-overview.png" width="49%"> <img src="screenshots/store-e-invoice.png" width="49%">
+<img src="screenshots/store-pages.png" width="49%"> <img src="screenshots/store-forms.png" width="49%">
+
+The pictures below show the German interface.
+
 ![Viewer with two tabs](screenshots/viewer.png)
 
-*Viewing: two PDF files as tabs in the dark "Jaspis" (jasper) design; search and the pencil are at
+*Viewing: two PDF files as tabs in the dark "Jasper" design; search and the pencil are at
 the top right.*
 
 ![Editing with a selected word](screenshots/editor.png)
 
-*Task "Bearbeiten" (edit): the bar of tasks, a selected word and the bar for font, bold, italic,
+*Task "Edit": the bar of tasks, a selected word and the bar for font, bold, italic,
 color and size.*
 
 ![Filling in a form](screenshots/formular.png)
 
-*Task "Formular" (form): a filled-in form.*
+*Task "Form": a filled-in form.*
 
 ![Page grid](screenshots/seiten.png)
 
-*Task "Seiten" (pages): all pages as a grid, one page selected.*
+*Task "Pages": all pages as a grid, one page selected.*
 
 ![Signing dialog](screenshots/signieren.png)
 
-*Task "Signieren" (sign): template, kind of signature, reason and password, with a preview.*
+*Task "Sign": template, kind of signature, reason and password, with a preview.*
 
 ![Settings](screenshots/einstellungen.png)
 
-*Settings, page "Ansicht" (view).*
+*Settings, page "View".*
 
 ![The four designs](screenshots/designs.png)
 
-*Standard and Jaspis, each light and dark.*
+*Standard and Jasper, each light and dark.*
 
 ## Features
 
@@ -60,36 +65,35 @@ color and size.*
 - Form fields can be filled in right here, without opening the tasks; Ctrl+Z and Ctrl+S undo and
   save.
 - Pointing at a note or a commented highlight shows its text.
-- Light and dark follow the system.
+- Light and dark follow the system; the Standard design takes the accent color of the system.
 - The window appears with the first page right away; everything else loads when needed.
 
 ### Tasks
 Viewing shows only the menu (top left), the magnifier and the pencil (top right). The pencil or
-Ctrl+E shows the bar of tasks: "Ansehen" (view, hides the bar again), "Prüfen" (review),
-"Bearbeiten" (edit), "Formular" (form), "Seiten" (pages) and "Signieren" (sign), with the tools of
-the chosen task next to it or below it. The pencil opens the task the document used last, the
-first time "Bearbeiten"; every tab keeps its own task. Ctrl+1 to Ctrl+5 choose the tasks directly.
-"Ansehen", Ctrl+E, or Esc when nothing is open or selected, lead back to viewing. In a narrow
-window buttons show only their icon; the word then appears as a tooltip.
+Ctrl+E shows the bar of tasks: "View" (hides the bar again), "Review", "Edit", "Form", "Pages" and
+"Sign", with the tools of the chosen task next to it or below it. The pencil opens the task the
+document used last, the first time "Edit"; every tab keeps its own task. Ctrl+1 to Ctrl+5 choose the
+tasks directly. "View", Ctrl+E, or Esc when nothing is open or selected, lead back to viewing. In a
+narrow window buttons show only their icon; the word then appears as a tooltip.
 
-The start menu entry "JASPE PDF Editor" opens files in "Bearbeiten".
+The start menu entry "JASPE PDF Editor" opens files in "Edit".
 
-All tasks except "Signieren" have undo and redo (Ctrl+Z, Ctrl+Shift+Z).
+All tasks except "Sign" have undo and redo (Ctrl+Z, Ctrl+Shift+Z).
 
-#### Prüfen (review)
-- "Kommentar" (comment): select text, choose "Kommentar" and type; the text is highlighted and
+#### Review
+- "Comment": select text, choose "Comment" and type; the text is highlighted and
   carries the comment. Without selected text, click on the page to place a note.
-- "Markierung" (highlight): select text and choose it, or choose it and drag over text.
+- "Highlight": select text and choose it, or choose it and drag over text.
 - Notes and highlights, also from other programs, can be selected and deleted, notes moved, and
   their comment changed.
 - Text of the pages can be selected and copied as in viewing.
 
-#### Bearbeiten (edit)
+#### Edit
 - Edit text: a click on text puts the cursor there, and you type in place. A line that consists
   of several parts in the PDF is edited as a whole. Enter, Tab or a click elsewhere takes the
   text, Esc discards it. Where several lines are possible, Shift+Enter or Alt+Enter breaks the
   line.
-- The bar at the text: font family, bold, italic, color, size, "Absatz" (paragraph), delete.
+- The bar at the text: font family, bold, italic, color, size, "Paragraph", delete.
   Selected characters (drag, double click, Shift+arrow keys) can get their own font, style, size
   and color.
 - Fonts: the standard families of every PDF application (Helvetica, Times, Courier, Symbol,
@@ -105,9 +109,9 @@ All tasks except "Signieren" have undo and redo (Ctrl+Z, Ctrl+Shift+Z).
   deleting, size and style apply to all selected objects.
 - Images and drawings on the page can be resized by their corners and moved one layer forward or
   backward or all the way to the front or back.
-- "Einfügen" (insert): text, images (PNG, JPEG, WebP, GIF) and shapes (rectangle, ellipse, line,
+- "Insert": text, images (PNG, JPEG, WebP, GIF) and shapes (rectangle, ellipse, line,
   arrow). A bar sets line color, fill and line width of drawings.
-- Paragraph: "Absatz" combines the selected text into a paragraph. Drag its right edge to set the
+- "Paragraph" combines the selected text into a paragraph. Drag its right edge to set the
   width; the text wraps as you type.
 - Copy, cut and paste (Ctrl+C, Ctrl+X, Ctrl+V): pasted objects go to the mouse pointer. Within a
   document text keeps its font, size and color; in another document it gets the same family if
@@ -119,33 +123,33 @@ Outside paragraphs, changes apply per text object (usually a word or a line). If
 lacks characters, JASPE PDF uses a similar standard font. If that one does not cover them either, a
 notice appears and another font has to be chosen.
 
-#### Formular (form)
+#### Form
 - Fill in forms: text fields (also multi-line), check boxes, radio buttons, combo boxes and list
   boxes. Tab moves to the next text field, Shift+Tab to the previous one. Read-only fields,
   buttons and signature fields stay unchanged.
-- "Feld hinzufügen" (add field): choose the kind (text, multi-line text, check box, radio button,
+- "Add field": choose the kind (text, multi-line text, check box, radio button,
   combo box, list box) and draw a rectangle on the page or click.
 - A handle at a field's corner selects it. The field can then be moved and resized, and its bar
   sets name, required, read-only, multi-line, entries, another radio button for the group, and
   deletes it. This works with fields already in the PDF too.
 
-#### Seiten (pages)
+#### Pages
 - The task shows all pages as a grid instead of the document.
 - A click selects a page, Ctrl+click adds or removes one, Shift+click selects a range, Ctrl+A all.
   Dragging moves the selected pages; a double click shows the page in viewing.
-- "Leere Seite" (empty page) adds a page in the format of its neighbour, A3 to A6 or US Letter,
-  portrait or landscape. "Aus PDF …" (from PDF) inserts all pages of one or more other files.
+- "Blank page" adds a page in the format of its neighbour, A3 to A6 or US Letter,
+  portrait or landscape. "From PDF …" inserts all pages of one or more other files.
   Both go after the last selected page, otherwise to the end.
 - The bar of the selected pages turns them left or right or deletes them (also Del).
 
-#### Signieren (sign)
-- "Signatur einfügen" (insert signature): draw a rectangle on the page or click, then pick a
+#### Sign
+- "Insert signature": draw a rectangle on the page or click, then pick a
   template and how to sign:
   - only visible: an image of the signature with name, department, place and date, no
     certificate; it can be moved and resized like an image;
   - signed, with filling in still allowed;
   - signed and locked.
-- Templates and certificates are set up under Settings → "Signieren". A certificate is made on
+- Templates and certificates are set up under Settings → "Signing". A certificate is made on
   your computer (RSA 3072, self-signed, five years) or imported from a `.p12`/`.pfx` file (RSA or
   elliptic curves P-256 and P-384); it can be exported as a `.p12`/`.pfx` file with a new
   password. A photo or scan of a handwritten signature loses its paper background.
@@ -163,12 +167,12 @@ notice appears and another font has to be chosen.
   timestamp from a time server such as DigiCert.
 - A file that is already signed can get further signatures with a certificate; "only visible" is
   not offered there because it would make the existing signatures invalid.
-- "Signatur entfernen" (remove signature): if the last signature of a file was made with your own
+- "Remove signature": if the last signature of a file was made with your own
   certificate, JASPE PDF can remove it again after asking for its password. The file is then as
   it was before signing and is saved under a name you choose.
 
 ### Saving
-- "Speichern" (save, Ctrl+S) is in the menu; "Speichern unter" (save as, Ctrl+Shift+S) appears
+- "Save" (Ctrl+S) is in the menu; "Save as" (Ctrl+Shift+S) appears
   there once the tasks are open.
 - Saving appends the changes to the file; the original bytes are kept. Before overwriting a file
   for the first time, JASPE PDF asks (cancel, save as, overwrite).
@@ -178,6 +182,7 @@ notice appears and another font has to be chosen.
 
 ### Touch and pen
 - A tap works like a click. Swiping scrolls what is under the finger; two fingers zoom and scroll.
+- On a touchpad, pinching with two fingers zooms (Wayland).
 - Holding a finger for half a second selects text in viewing and drags in the tasks, like the
   pressed mouse button. Selected objects, handles and sliders drag at once.
 - A long press on a button that shows only its icon shows its word; on a link it shows where the
@@ -204,12 +209,11 @@ notice appears and another font has to be chosen.
 - Attachments (embedded files) are never opened or extracted. Only the XML of an e-invoice is read,
   as plain data. Saving keeps attachments unchanged.
 - Network: JASPE PDF goes online only to fetch a timestamp when signing, if the signature template
-  names a time server and "Netzwerkzugriffe zulassen" (allow network access, Settings →
-  "Allgemein") is on; it is off by default. The PDF library has no network access while its
-  sandbox is in effect (see the exceptions above).
+  names a time server and "Allow network access" (Settings → "General") is on; it is off by default.
+  The PDF library has no network access while its sandbox is in effect (see the exceptions above).
 - Private keys for signing never leave the main process and are stored only encrypted (PBES2 with
   scrypt and AES-256). JASPE PDF does not store passwords itself; a remembered password is kept
-  by the password store of the system (see "Signieren").
+  by the password store of the system (see "Sign").
 - Only `http`, `https` and `mailto` links are opened; `file:`, `javascript:` and other schemes never
   are, nor addresses with control characters or invisible direction and zero-width characters.
   Before opening a link, JASPE PDF asks and shows where it leads (host or recipient) and the full
@@ -239,28 +243,28 @@ notice appears and another font has to be chosen.
 - E-invoices (ZUGFeRD, Factur-X): changes to the visible content do not change the embedded XML,
   which is what counts legally, and the file is no longer valid PDF/A-3 afterwards.
 
-E-invoices: if a PDF carries an e-invoice (ZUGFeRD, Factur-X, XRechnung in CII or UBL), "E-Rechnung"
+E-invoices: if a PDF carries an e-invoice (ZUGFeRD, Factur-X, XRechnung in CII or UBL), "E-invoice"
 shows at the top right. A click opens the invoice data at the right side: number, dates, seller,
 buyer, bank account, positions, taxes and totals, or all values of the file. A click on a value
 copies it. The XML is read as plain data in the sandboxed render process, without DTDs or external
 references. A setting opens the panel whenever such a file is opened.
 
 ### Settings and design
-Hamburger menu at the top left, then "Einstellungen" (settings); the shortcut is Ctrl+comma. The
+Hamburger menu at the top left, then "Settings"; the shortcut is Ctrl+comma. The
 pages:
 
-- "Allgemein" (general): start as window or maximized; ask once or per document when closing with
-  changes; recent files on or off and how many; show the target of a link when pointing at it;
-  ask before opening links; remove attachments from mail links; show invoice data on opening;
-  allow network access (only for timestamps when signing, off by default).
-- "Ansicht" (view): design Standard or "Jaspis" (banded jasper behind the pages with slow waves
-  running through it, buttons and bars of tinted glass), each light or dark following the system;
-  Jaspis needs a little more computing time, and the movement can be turned off. Size of the
-  interface from 70 to 200 %, separately for desktop and tablet use if wanted. Thin or normal
-  scroll bars, scroll speed. Floating buttons for rotating the view. Grid for moving: on or off,
-  spacing in millimetres. Show the image itself while resizing.
-- "Tastenkürzel" (shortcuts): all shortcuts can be changed.
-- "Signieren" (signing): templates, certificates and remembered reasons.
+- "General": language (system, English or German); start as window or maximized; ask once or per
+  document when closing with changes; recent files on or off and how many; show the target of a link
+  when pointing at it; ask before opening links; remove attachments from mail links; show invoice
+  data on opening; allow network access (only for timestamps when signing, off by default).
+- "View": design Standard or "Jasper" (banded jasper behind the pages with slow waves running
+  through it, buttons and bars of tinted glass), each light or dark following the system, Standard
+  in the accent color of the system; Jasper needs a little more computing time, and the movement can
+  be turned off. Size of the interface from 70 to 200 %, separately for desktop and tablet use if
+  wanted. Thin or normal scroll bars, scroll speed. Floating buttons for rotating the view. Grid for
+  moving: on or off, spacing in millimetres. Show the image itself while resizing.
+- "Shortcuts": all shortcuts can be changed.
+- "Signing": templates, certificates and remembered reasons.
 - "Info": version, PDFium build, vendor, website, support, license.
 
 ## Installation
@@ -278,6 +282,8 @@ Windows settings; your settings in `%APPDATA%\OxFaTech\JASPE` are kept.
 
 The installer is not signed, so Windows SmartScreen warns on first start: "More info", then
 "Run anyway".
+
+Microsoft Store: a version for the Store is in preparation.
 
 winget: the package `OxFaTech.JASPEPDF` has been submitted but is not accepted yet. Until it is
 listed, use the installer from the releases.
@@ -341,7 +347,7 @@ Default keys, changeable in the program.
 | Find | Ctrl+F |
 | Next / previous hit | Enter or F3 / Shift+Enter |
 | Tasks on / off (like the pencil) | Ctrl+E |
-| Task Prüfen / Bearbeiten / Formular / Seiten / Signieren | Ctrl+1 / Ctrl+2 / Ctrl+3 / Ctrl+4 / Ctrl+5 |
+| Task Review / Edit / Form / Pages / Sign | Ctrl+1 / Ctrl+2 / Ctrl+3 / Ctrl+4 / Ctrl+5 |
 | Undo / redo | Ctrl+Z / Ctrl+Shift+Z |
 | Copy / cut / paste | Ctrl+C / Ctrl+X / Ctrl+V |
 | Save / save as | Ctrl+S / Ctrl+Shift+S |
