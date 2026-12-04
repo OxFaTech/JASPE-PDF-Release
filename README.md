@@ -385,5 +385,6 @@ JASPE PDF includes PDFium and other third-party components. Their licenses come 
 
 - Website: [oxfatech.de](https://oxfatech.de)
 - Support: [support@oxfatech.de](mailto:support@oxfatech.de)
+- Privacy policy: [English](PRIVACY.md), [Deutsch](PRIVACY.de.md)
 
 © 2026 Lucas Damme, OxFaTech Computer Services
