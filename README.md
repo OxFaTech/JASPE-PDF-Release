@@ -2,7 +2,8 @@
 
 <img src="screenshots/icon.png" width="96">
 
-**[Download the latest release](https://github.com/OxFaTech/JASPE-PDF-Release/releases/latest)**
+**[Download the latest release](https://github.com/OxFaTech/JASPE-PDF-Release/releases/latest)** ·
+**[Microsoft Store](https://apps.microsoft.com/detail/9NP3M7WFWXFD)**
 
 PDF viewer and editor for Linux and Windows (x64) by OxFaTech: view PDF files, edit them, fill in
 and build forms, arrange pages, sign. Free of charge, closed source. The user interface is in
@@ -271,7 +272,13 @@ pages:
 
 ### Windows
 
-Download `JASPE_PDF-<version>-x64-setup.exe` from the
+Recommended: [JASPE PDF in the Microsoft Store](https://apps.microsoft.com/detail/9NP3M7WFWXFD)
+(Windows 10 and 11, x64). The Store version is signed by Microsoft, so Smart App Control and
+SmartScreen do not block it, and the Store installs updates by itself. New versions reach the
+Store a few days after the releases here, once Microsoft has checked them. Its settings are kept
+inside the app's own folder and are removed when it is uninstalled.
+
+Alternatively, download `JASPE_PDF-<version>-x64-setup.exe` from the
 [releases](https://github.com/OxFaTech/JASPE-PDF-Release/releases/latest) (Windows 10 and 11, x64).
 The installer asks whether to install for the current user only (no administrator rights needed,
 into `%LOCALAPPDATA%\Programs\JASPE PDF`) or for all users (`C:\Program Files\JASPE PDF`). It
@@ -281,9 +288,7 @@ of PDF files offers "Bearbeiten" (edit); only you choose the default app. Uninst
 Windows settings; your settings in `%APPDATA%\OxFaTech\JASPE` are kept.
 
 The installer is not signed, so Windows SmartScreen warns on first start: "More info", then
-"Run anyway".
-
-Microsoft Store: a version for the Store is in preparation.
+"Run anyway". Where Smart App Control is on, Windows blocks it; use the Store version there.
 
 winget: the package `OxFaTech.JASPEPDF` has been submitted but is not accepted yet. Until it is
 listed, use the installer from the releases.
