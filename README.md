@@ -276,7 +276,9 @@ Recommended: [JASPE PDF in the Microsoft Store](https://apps.microsoft.com/detai
 (Windows 10 and 11, x64). The Store version is signed by Microsoft, so Smart App Control and
 SmartScreen do not block it, and the Store installs updates by itself. New versions reach the
 Store a few days after the releases here, once Microsoft has checked them. Its settings are kept
-inside the app's own folder and are removed when it is uninstalled.
+inside the app's own folder and are removed when it is uninstalled. In the right-click menu of PDF
+files it adds "Edit with JASPE" (German Windows: "Mit JASPE bearbeiten"); in the new menu of
+Windows 11 it is under "App extensions", and "Customize menu" can show it in the menu itself.
 
 Alternatively, download `JASPE_PDF-<version>-x64-setup.exe` from the
 [releases](https://github.com/OxFaTech/JASPE-PDF-Release/releases/latest) (Windows 10 and 11, x64).
