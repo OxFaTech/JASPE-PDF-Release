@@ -1,6 +1,6 @@
 # Datenschutzerklärung JASPE PDF
 
-Stand: 4. Dezember 2026 · [English](PRIVACY.md)
+Stand: 22. Dezember 2026 · [English](PRIVACY.md)
 
 Verantwortlich: Lucas Damme, OxFaTech Computer Services, E-Mail: support@oxfatech.de.
 Anschrift siehe Kontaktangaben unter https://oxfatech.de.
@@ -32,12 +32,28 @@ anderen Versionen bleibt der oben genannte Ordner und lässt sich von Hand lösc
 
 ## Verbindungen ins Internet
 
-Netzwerkzugriffe sind ab Werk ausgeschaltet. Nur wenn sie in den Einstellungen erlaubt sind und eine
-Signaturvorlage einen Zeitserver nutzt, fragt JASPE beim Signieren diesen Zeitserver nach einem
-Zeitstempel (RFC 3161). Übermittelt wird dabei nur ein Prüfwert (Hash) der Signatur und eine Zufallszahl,
-nicht das Dokument. Voreingestellt ist der Zeitserver von DigiCert (timestamp.digicert.com); er lässt
-sich ändern. Wie jeder Server sieht der Zeitserver dabei die IP-Adresse; für ihn gilt die
-Datenschutzerklärung seines Betreibers.
+JASPE geht nur in den folgenden Fällen ins Internet. Dokumente oder Inhalte daraus werden dabei nie
+übermittelt.
+
+**Zeitstempel beim Signieren.** Ab Werk ausgeschaltet. Nur wenn „Netzwerkzugriffe zulassen“ in den
+Einstellungen an ist und eine Signaturvorlage einen Zeitserver nutzt, fragt JASPE beim Signieren
+diesen Zeitserver nach einem Zeitstempel (RFC 3161). Übermittelt werden nur ein Prüfwert (Hash) der
+Signatur und eine Zufallszahl. Voreingestellt ist der Zeitserver von DigiCert
+(timestamp.digicert.com); er lässt sich ändern.
+
+**Texterkennung für Scans.** Wer eingescannte Seiten verbessern lässt, braucht dafür einmalig
+Erkennungsdateien (etwa 190 MB). JASPE fragt vorher und lädt sie nur nach Zustimmung von GitHub
+(github.com/OxFaTech/JASPE-PDF-Release). Die Erkennung selbst läuft danach auf dem eigenen Rechner.
+
+**Wörterbücher für Scans.** Zum Prüfen unsicher gelesener Wörter kann JASPE die Wörterbücher Deutsch
+und Englisch von LibreOffice laden (etwa 5 MB, raw.githubusercontent.com). Das geschieht nur nach
+Zustimmung beim Verbessern oder über den Knopf „Laden“ in den Einstellungen. Es geht auch ohne.
+
+Die beiden Downloads für Scans hängen nicht vom Schalter „Netzwerkzugriffe zulassen“ ab, sondern nur
+von der jeweiligen Zustimmung.
+
+Wie jeder Server sehen auch diese Server die IP-Adresse. Für den Zeitserver gilt die
+Datenschutzerklärung seines Betreibers, für die Downloads die von GitHub.
 
 Links in PDF-Dateien öffnet JASPE nicht selbst: Nach Rückfrage (abschaltbar) übergibt es sie an den
 Browser oder das Mailprogramm des Systems.

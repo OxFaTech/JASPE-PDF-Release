@@ -1,6 +1,6 @@
 # Privacy policy of JASPE PDF
 
-As of December 4, 2026 · [Deutsch](PRIVACY.de.md)
+As of December 22, 2026 · [Deutsch](PRIVACY.de.md)
 
 Responsible: Lucas Damme, OxFaTech Computer Services, email: support@oxfatech.de.
 Postal address: see the contact details at https://oxfatech.de.
@@ -31,11 +31,27 @@ above stays and can be deleted by hand.
 
 ## Connections to the internet
 
-Network access is off by default. Only if it is allowed in the settings and a signature template uses
-a time server does JASPE ask that time server for a time stamp (RFC 3161) when signing. Only a check
-value (hash) of the signature and a random number are sent, never the document. The preset time server
-is DigiCert's (timestamp.digicert.com); it can be changed. Like any server, the time server sees your
-IP address; its operator's privacy policy applies to it.
+JASPE goes online only in the following cases. Documents or their contents are never sent.
+
+**Time stamps when signing.** Off by default. Only if “Allow network access” is on in the settings
+and a signature template uses a time server does JASPE ask that time server for a time stamp (RFC
+3161) when signing. Only a check value (hash) of the signature and a random number are sent. The
+preset time server is DigiCert's (timestamp.digicert.com); it can be changed.
+
+**Text recognition for scans.** Improving scanned pages needs recognition files once (about 190 MB).
+JASPE asks first and downloads them from GitHub (github.com/OxFaTech/JASPE-PDF-Release) only if you
+agree. The recognition itself then runs on your own computer.
+
+**Dictionaries for scans.** To check words read with doubt, JASPE can download the German and
+English dictionaries of LibreOffice (about 5 MB, raw.githubusercontent.com). This happens only if
+you agree when improving pages, or with the “Load” button in the settings. It also works without
+them.
+
+The two downloads for scans do not depend on the setting “Allow network access”, only on your
+agreement each time.
+
+Like any server, these servers see your IP address. The time server operator's privacy policy
+applies to the time server, GitHub's to the downloads.
 
 JASPE does not open links in PDF files itself: after asking (can be turned off) it hands them to the
 system's browser or mail program.

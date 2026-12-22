@@ -209,8 +209,12 @@ notice appears and another font has to be chosen.
   program is started, and links to other files or into attachments are ignored.
 - Attachments (embedded files) are never opened or extracted. Only the XML of an e-invoice is read,
   as plain data. Saving keeps attachments unchanged.
-- Network: JASPE PDF goes online only to fetch a timestamp when signing, if the signature template
-  names a time server and "Allow network access" (Settings → "General") is on; it is off by default.
+- Network: JASPE PDF goes online in two cases only. When signing it fetches a timestamp, if the
+  signature template names a time server and "Allow network access" (Settings → "General") is on; it
+  is off by default. To improve scanned pages it downloads the text recognition once (about 190 MB,
+  from this repository) and, if you want, dictionaries (about 5 MB, LibreOffice on GitHub). This does
+  not depend on that setting: JASPE PDF asks first, or you choose "Load" for the dictionaries in the
+  settings. Your documents are never sent.
   The PDF library has no network access while its sandbox is in effect (see the exceptions above).
 - Private keys for signing never leave the main process and are stored only encrypted (PBES2 with
   scrypt and AES-256). JASPE PDF does not store passwords itself; a remembered password is kept
@@ -292,8 +296,7 @@ Windows settings; your settings in `%APPDATA%\OxFaTech\JASPE` are kept.
 The installer is not signed, so Windows SmartScreen warns on first start: "More info", then
 "Run anyway". Where Smart App Control is on, Windows blocks it; use the Store version there.
 
-winget: the package `OxFaTech.JASPEPDF` has been submitted but is not accepted yet. Until it is
-listed, use the installer from the releases.
+winget: `winget install OxFaTech.JASPEPDF`. New versions can appear there a little later.
 
 Portable: unpack `JASPE_PDF-<version>-x64-portable.zip` and start `jaspe.exe` in the folder
 "JASPE PDF". While `portable.txt` is next to it, settings, recent files and crash reports stay in
