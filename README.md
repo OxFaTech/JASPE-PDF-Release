@@ -407,6 +407,15 @@ JASPE stands for "Just A Smart PDF Editor" and for Jaspe, the jasper stone. Seal
 this stone. Their imprint on a document showed that it was finished and genuine. A PDF often feels
 the same: set in stone and sealed. With JASPE PDF you can still view, fill in and change it.
 
+## Use of AI
+
+The source code, texts and graphics of JASPE PDF are created with the help of AI. I review them
+together with AI, test the app before release and take responsibility for them.
+
+The app itself uses AI only to improve scanned pages. Recognition models (PaddleOCR, UVDoc)
+straighten pages, find text, pictures and tables, and read printed text. They run on your computer.
+Recognised text may contain errors.
+
 ## License
 
 Use is free of charge, all rights reserved. Obtain it only from OxFaTech's sources; no
