@@ -5,9 +5,9 @@
 **[Download the latest release](https://github.com/OxFaTech/JASPE-PDF-Release/releases/latest)** ·
 **[Microsoft Store](https://apps.microsoft.com/detail/9NP3M7WFWXFD)**
 
-PDF viewer and editor for Linux and Windows (x64) by OxFaTech: view PDF files, edit them, fill in
-and build forms, arrange pages, sign. Free of charge, closed source. The user interface is in
-English and German.
+PDF viewer and editor for Linux and Windows (x64) and macOS (Apple silicon) by OxFaTech: view PDF
+files, edit them, fill in and build forms, arrange pages, sign. Free of charge, closed source. The
+user interface is in English and German.
 
 This repository contains only the finished packages (releases), no source code.
 
@@ -156,7 +156,8 @@ notice appears and another font has to be chosen.
   password. A photo or scan of a handwritten signature loses its paper background.
 - The private key is stored only encrypted with your password. JASPE PDF does not store the
   password itself. If you choose to have it remembered, it goes to the password store of the
-  system (GNOME Keyring or KWallet on Linux, Windows Credential Manager on Windows).
+  system (GNOME Keyring or KWallet on Linux, Windows Credential Manager on Windows, Keychain
+  on macOS).
   - Windows Hello: where it is set up, the remembered password is stored encrypted and released
     only after Windows Hello has confirmed you (face, finger or PIN).
   - Security key (Windows): the remembered password can instead be tied to a FIDO2 security key;
@@ -204,6 +205,8 @@ notice appears and another font has to be chosen.
     code generated at run time. If Windows refuses the AppContainer, JASPE PDF says so; the
     process then cannot write, but it can read the files JASPE PDF can read and reach the
     network.
+  - macOS: a Seatbelt sandbox (no network, no starting programs, no writing; below the home folder
+    it reads only the fonts). If macOS refuses it, JASPE PDF says so.
 - Scripts in PDF files are never run: the PDFium build used has no JavaScript engine and no XFA.
 - PDF actions have no effect except links: forms are not submitted, no data is imported, no
   program is started, and links to other files or into attachments are ignored.
@@ -303,6 +306,28 @@ Portable: unpack `JASPE_PDF-<version>-x64-portable.zip` and start `jaspe.exe` in
 the subfolder `Daten` instead of the user profile; there are no start menu entries and no file
 association. To remove it, delete the folder.
 
+### macOS
+
+Download `JASPE_PDF-<version>-arm64.dmg` from the
+[releases](https://github.com/OxFaTech/JASPE-PDF-Release/releases/latest) (macOS 11 and newer, Macs
+with Apple silicon only; Intel Macs are not supported).
+Open it and drag "JASPE PDF" into "Applications".
+
+JASPE PDF is free of charge and not notarized by Apple, which would need a paid developer
+membership. macOS therefore blocks it on first start. To allow it once:
+
+1. Open "JASPE PDF" and close the warning; do not move the app to the Trash.
+2. Open System Settings → "Privacy & Security", scroll down to "Security" and click "Open Anyway".
+   The button is there for about an hour after you tried to open the app.
+3. Confirm and enter your login password.
+
+Up to macOS 14, a right click on the app and "Open" works as well. A new version may have to be
+allowed again. On Macs managed by a company or school this can be blocked. Apple describes the steps
+[here](https://support.apple.com/guide/mac-help/mh40616/mac).
+
+Only allow a copy you downloaded from this page. To remove JASPE PDF, move it to the Trash; your
+settings stay in `~/Library/Application Support/jaspe`.
+
 ### Arch Linux / CachyOS: pacman repository
 
 Add once to `/etc/pacman.conf`:
@@ -342,7 +367,7 @@ or `kdialog` as the file dialog and `xdg-open` for links; without those, a notic
 
 ## Shortcuts
 
-Default keys, changeable in the program.
+Default keys, changeable in the program. On a Mac, ⌘ takes the place of Ctrl; tabs change with ⌃Tab.
 
 | Action | Keys |
 |---|---|
